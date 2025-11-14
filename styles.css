@@ -1,0 +1,36 @@
+/*general default display*/
+body {
+    font: 700;
+    font-size: large;
+    font-family: Arial, sans-serif;
+    background-attachment: fixed;
+    background-color: azure;
+    flex-direction: column-reverse;
+    padding: 10px;
+    scroll-behavior: smooth;
+    text-align: justify;
+}
+header a link {
+    cursor: auto;
+    color: blanchedalmond;
+}
+header image {
+    width: 200px;height: 200px;border-radius: 50%; overflow: hidden;border: 4px  solid #3498db;
+    object-fit: cover;
+}
+header nav {
+    background-color: bisque; font-weight: 700;padding: 20px; transform-style: preserve-3d;
+}
+section {
+    background-color:bisque (196, 205, 205);-webkit-animation: normal; font-weight: 700; color-scheme: 20px;
+
+}
+.origin div {
+    background-image: -moz-radial-gradient(); background-color: rgb(124, 99, 62);
+}
+.offschool div h4 {color: chartreuse; 
+
+}
+.h1,h4 {
+    color: rgb(15, 231, 29);
+}
